@@ -1,4 +1,4 @@
-# Welcome to the Java Developer Junior Priklady repository contains!
+# Welcome to the Java Developer Junior Course repository !
 
 
 ## basicexamples:
